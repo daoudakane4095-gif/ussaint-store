@@ -1,10 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#050812">
-
 <title>USSAINT — Premium Streetwear</title>
 
 <style>
@@ -25,15 +25,9 @@
   --card:rgba(255,255,255,.045);
 }
 
-*{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-}
+*{box-sizing:border-box;margin:0;padding:0}
 
-html{
-  scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth}
 
 body{
   font-family:Inter,Arial,sans-serif;
@@ -57,7 +51,7 @@ body::before{
   background-size:55px 55px;
 }
 
-/* ================= HEADER ================= */
+/* HEADER */
 
 header{
   position:fixed;
@@ -117,9 +111,7 @@ nav a{
   transition:.3s;
 }
 
-nav a:hover{
-  color:var(--cyan);
-}
+nav a:hover{color:var(--cyan)}
 
 .cart-button{
   border:1px solid var(--line);
@@ -131,13 +123,9 @@ nav a:hover{
   cursor:pointer;
 }
 
-.menu{
-  display:none;
-  font-size:27px;
-  cursor:pointer;
-}
+.menu{display:none;font-size:27px;cursor:pointer}
 
-/* ================= HERO ================= */
+/* HERO */
 
 .hero{
   min-height:100vh;
@@ -157,19 +145,15 @@ nav a:hover{
 }
 
 .glow.one{
-  width:430px;
-  height:430px;
+  width:430px;height:430px;
   background:rgba(25,221,255,.12);
-  left:-160px;
-  top:100px;
+  left:-160px;top:100px;
 }
 
 .glow.two{
-  width:450px;
-  height:450px;
+  width:450px;height:450px;
   background:rgba(123,69,255,.12);
-  right:-160px;
-  bottom:-80px;
+  right:-160px;bottom:-80px;
 }
 
 .hero-content{
@@ -186,8 +170,7 @@ nav a:hover{
   height:min(650px,90vw);
   object-fit:cover;
   border-radius:30%;
-  left:50%;
-  top:50%;
+  left:50%;top:50%;
   transform:translate(-50%,-50%);
   opacity:.075;
   filter:grayscale(1) brightness(2);
@@ -214,13 +197,7 @@ nav a:hover{
   font-weight:900;
   line-height:.85;
   letter-spacing:-7px;
-  background:linear-gradient(
-    100deg,
-    #fff,
-    #c9f8ff,
-    var(--cyan),
-    var(--purple)
-  );
+  background:linear-gradient(100deg,#fff,#c9f8ff,var(--cyan),var(--purple));
   -webkit-background-clip:text;
   color:transparent;
 }
@@ -233,17 +210,10 @@ nav a:hover{
 }
 
 .energy{
-  width:180px;
-  height:3px;
+  width:180px;height:3px;
   margin:25px auto;
   border-radius:50px;
-  background:linear-gradient(
-    90deg,
-    transparent,
-    var(--cyan),
-    var(--purple),
-    transparent
-  );
+  background:linear-gradient(90deg,transparent,var(--cyan),var(--purple),transparent);
   box-shadow:0 0 25px var(--cyan);
 }
 
@@ -312,7 +282,7 @@ nav a:hover{
   color:#fff;
 }
 
-/* ================= MARQUEE ================= */
+/* MARQUEE */
 
 .marquee{
   overflow:hidden;
@@ -335,25 +305,18 @@ nav a:hover{
   letter-spacing:2px;
 }
 
-.marquee b{
-  color:var(--cyan);
-}
+.marquee b{color:var(--cyan)}
 
 @keyframes move{
   from{transform:translateX(0)}
   to{transform:translateX(-50%)}
 }
 
-/* ================= GENERAL ================= */
+/* GENERAL */
 
-section{
-  padding:100px 5%;
-}
+section{padding:100px 5%}
 
-.container{
-  max-width:1200px;
-  margin:auto;
-}
+.container{max-width:1200px;margin:auto}
 
 .eyebrow{
   color:var(--cyan);
@@ -378,7 +341,7 @@ section{
   margin-bottom:40px;
 }
 
-/* ================= PAYS ================= */
+/* PAYS */
 
 .country-grid{
   display:grid;
@@ -397,50 +360,34 @@ section{
   transition:.35s;
 }
 
-.country:hover{
-  transform:translateY(-5px);
-}
+.country:hover{transform:translateY(-5px)}
 
 .country.active{
   border-color:var(--cyan);
-  box-shadow:
-    0 0 0 1px rgba(25,221,255,.15),
-    0 25px 70px rgba(25,221,255,.10);
+  box-shadow:0 0 0 1px rgba(25,221,255,.15),0 25px 70px rgba(25,221,255,.10);
 }
 
 .country.mr.active{
   border-color:var(--orange);
-  box-shadow:
-    0 0 0 1px rgba(255,157,56,.15),
-    0 25px 70px rgba(255,157,56,.10);
+  box-shadow:0 0 0 1px rgba(255,157,56,.15),0 25px 70px rgba(255,157,56,.10);
 }
 
 .country::after{
   content:"";
   position:absolute;
-  width:220px;
-  height:220px;
+  width:220px;height:220px;
   border-radius:50%;
-  right:-100px;
-  top:-100px;
+  right:-100px;top:-100px;
   background:var(--cyan);
   filter:blur(80px);
   opacity:.18;
 }
 
-.country.mr::after{
-  background:var(--orange);
-}
+.country.mr::after{background:var(--orange)}
 
-.country > *{
-  position:relative;
-  z-index:2;
-}
+.country > *{position:relative;z-index:2}
 
-.flag{
-  font-size:42px;
-  margin-bottom:15px;
-}
+.flag{font-size:42px;margin-bottom:15px}
 
 .country-status{
   display:inline-block;
@@ -476,13 +423,7 @@ section{
   margin-bottom:18px;
 }
 
-.country-price{
-  font-size:30px;
-  font-weight:900;
-  margin-bottom:22px;
-}
-
-/* ================= PRODUCTS ================= */
+/* PRODUCTS */
 
 .products{
   display:grid;
@@ -519,14 +460,11 @@ section{
   transition:.5s;
 }
 
-.product:hover img{
-  transform:scale(1.06);
-}
+.product:hover img{transform:scale(1.06)}
 
 .tag{
   position:absolute;
-  top:12px;
-  left:12px;
+  top:12px;left:12px;
   padding:7px 10px;
   border-radius:100px;
   background:rgba(5,8,18,.8);
@@ -537,9 +475,7 @@ section{
   z-index:2;
 }
 
-.product-info{
-  padding:19px;
-}
+.product-info{padding:19px}
 
 .product-info h3{
   font-family:Montserrat,sans-serif;
@@ -560,11 +496,6 @@ section{
   gap:10px;
 }
 
-.price{
-  font-size:17px;
-  font-weight:900;
-}
-
 .country-mini{
   display:block;
   color:#7e8b9d;
@@ -583,11 +514,9 @@ section{
   cursor:pointer;
 }
 
-.add:hover{
-  background:var(--cyan);
-}
+.add:hover{background:var(--cyan)}
 
-/* ================= GALLERY ================= */
+/* GALLERY */
 
 .gallery{
   display:grid;
@@ -610,11 +539,9 @@ section{
   transition:.5s;
 }
 
-.gallery-item:hover img{
-  transform:scale(1.08);
-}
+.gallery-item:hover img{transform:scale(1.08)}
 
-/* ================= FEATURES ================= */
+/* FEATURES */
 
 .features{
   display:grid;
@@ -629,15 +556,8 @@ section{
   background:rgba(255,255,255,.035);
 }
 
-.feature-icon{
-  font-size:28px;
-  margin-bottom:15px;
-}
-
-.feature h3{
-  font-size:15px;
-  margin-bottom:8px;
-}
+.feature-icon{font-size:28px;margin-bottom:15px}
+.feature h3{font-size:15px;margin-bottom:8px}
 
 .feature p{
   color:var(--muted);
@@ -645,7 +565,7 @@ section{
   line-height:1.6;
 }
 
-/* ================= CTA ================= */
+/* CTA */
 
 .cta{
   text-align:center;
@@ -654,16 +574,13 @@ section{
   padding:100px 25px;
   border:1px solid var(--line);
   border-radius:35px;
-  background:
-    radial-gradient(circle at 50% 0%,rgba(25,221,255,.15),transparent 50%),
-    rgba(255,255,255,.035);
+  background:radial-gradient(circle at 50% 0%,rgba(25,221,255,.15),transparent 50%),rgba(255,255,255,.035);
 }
 
 .cta::before{
   content:"USSAINT";
   position:absolute;
-  left:50%;
-  top:50%;
+  left:50%;top:50%;
   transform:translate(-50%,-50%);
   font-family:Montserrat,sans-serif;
   font-size:clamp(80px,15vw,180px);
@@ -672,10 +589,7 @@ section{
   opacity:.025;
 }
 
-.cta > *{
-  position:relative;
-  z-index:2;
-}
+.cta > *{position:relative;z-index:2}
 
 .cta h2{
   font-family:Montserrat,sans-serif;
@@ -697,7 +611,7 @@ section{
   gap:12px;
 }
 
-/* ================= FOOTER ================= */
+/* FOOTER */
 
 footer{
   padding:50px 5%;
@@ -740,15 +654,13 @@ footer{
   border-color:var(--cyan);
 }
 
-/* ================= FLOATING ================= */
+/* FLOATING */
 
-.whatsapp,
-.snapchat{
+.whatsapp,.snapchat{
   position:fixed;
   right:20px;
   z-index:900;
-  width:58px;
-  height:58px;
+  width:58px;height:58px;
   border-radius:50%;
   display:flex;
   align-items:center;
@@ -773,12 +685,9 @@ footer{
   box-shadow:0 12px 35px rgba(255,217,61,.25);
 }
 
-.whatsapp:hover,
-.snapchat:hover{
-  transform:scale(1.08);
-}
+.whatsapp:hover,.snapchat:hover{transform:scale(1.08)}
 
-/* ================= CART ================= */
+/* CART */
 
 .overlay{
   display:none;
@@ -789,9 +698,7 @@ footer{
   backdrop-filter:blur(6px);
 }
 
-.overlay.show{
-  display:block;
-}
+.overlay.show{display:block}
 
 .cart{
   position:fixed;
@@ -808,9 +715,7 @@ footer{
   flex-direction:column;
 }
 
-.cart.show{
-  right:0;
-}
+.cart.show{right:0}
 
 .cart-header{
   display:flex;
@@ -819,13 +724,10 @@ footer{
   margin-bottom:20px;
 }
 
-.cart-header h2{
-  font-family:Montserrat,sans-serif;
-}
+.cart-header h2{font-family:Montserrat,sans-serif}
 
 .close-cart{
-  width:38px;
-  height:38px;
+  width:38px;height:38px;
   border:0;
   border-radius:12px;
   background:rgba(255,255,255,.08);
@@ -834,14 +736,8 @@ footer{
   cursor:pointer;
 }
 
-.cart-items{
-  flex:1;
-  overflow:auto;
-}
-
-.empty{
-  color:#7e8b9d;
-}
+.cart-items{flex:1;overflow:auto}
+.empty{color:#7e8b9d}
 
 .cart-item{
   display:flex;
@@ -852,9 +748,7 @@ footer{
   border-bottom:1px solid var(--line);
 }
 
-.cart-item strong{
-  font-size:13px;
-}
+.cart-item strong{font-size:13px}
 
 .cart-item small{
   display:block;
@@ -879,20 +773,14 @@ footer{
   display:flex;
   justify-content:space-between;
   margin-bottom:17px;
-  font-size:20px;
+  font-size:17px;
   font-weight:900;
 }
 
-.cart-orders{
-  display:grid;
-  gap:10px;
-}
+.cart-orders{display:grid;gap:10px}
+.cart-orders .btn{width:100%}
 
-.cart-orders .btn{
-  width:100%;
-}
-
-/* ================= SNAP MODAL ================= */
+/* SNAP MODAL */
 
 .snap-modal{
   position:fixed;
@@ -906,9 +794,7 @@ footer{
   backdrop-filter:blur(12px);
 }
 
-.snap-modal.show{
-  display:flex;
-}
+.snap-modal.show{display:flex}
 
 .snap-box{
   width:min(500px,100%);
@@ -923,22 +809,14 @@ footer{
 }
 
 @keyframes snapAppear{
-  from{
-    opacity:0;
-    transform:scale(.92) translateY(20px);
-  }
-  to{
-    opacity:1;
-    transform:scale(1) translateY(0);
-  }
+  from{opacity:0;transform:scale(.92) translateY(20px)}
+  to{opacity:1;transform:scale(1) translateY(0)}
 }
 
 .snap-close{
   position:absolute;
-  right:15px;
-  top:15px;
-  width:38px;
-  height:38px;
+  right:15px;top:15px;
+  width:38px;height:38px;
   border:0;
   border-radius:12px;
   background:rgba(255,255,255,.08);
@@ -948,8 +826,7 @@ footer{
 }
 
 .snap-icon{
-  width:65px;
-  height:65px;
+  width:65px;height:65px;
   margin:0 auto 15px;
   display:flex;
   align-items:center;
@@ -1009,19 +886,16 @@ footer{
   font-weight:900;
 }
 
-.copy-success.show{
-  display:block;
-}
+.copy-success.show{display:block}
 
-/* ================= MOBILE ================= */
+/* MOBILE */
 
 @media(max-width:850px){
 
   nav{
     display:none;
     position:absolute;
-    left:5%;
-    right:5%;
+    left:5%;right:5%;
     top:70px;
     padding:20px;
     border-radius:20px;
@@ -1031,105 +905,42 @@ footer{
     margin:0;
   }
 
-  nav.show{
-    display:flex;
-  }
+  nav.show{display:flex}
 
-  .menu{
-    display:block;
-    margin-left:0;
-  }
+  .menu{display:block;margin-left:0}
 
-  .country-grid{
-    grid-template-columns:1fr;
-  }
-
-  .products{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .features{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .gallery{
-    grid-template-columns:repeat(2,1fr);
-  }
+  .country-grid{grid-template-columns:1fr}
+  .products{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
 }
 
 @media(max-width:520px){
 
-  header{
-    padding:12px 4%;
-  }
+  header{padding:12px 4%}
 
-  .logo-link span{
-    font-size:15px;
-    letter-spacing:2px;
-  }
+  .logo-link span{font-size:15px;letter-spacing:2px}
+  .logo-link img{width:38px;height:38px}
 
-  .logo-link img{
-    width:38px;
-    height:38px;
-  }
+  .hero{padding-top:120px}
+  .hero h1{letter-spacing:-4px}
 
-  .hero{
-    padding-top:120px;
-  }
+  .hero-watermark{width:95vw;height:95vw}
 
-  .hero h1{
-    letter-spacing:-4px;
-  }
+  section{padding:75px 5%}
 
-  .hero-watermark{
-    width:95vw;
-    height:95vw;
-  }
+  .products{gap:12px}
+  .product-info{padding:13px}
+  .product-info h3{font-size:13px}
+  .add{padding:8px;font-size:10px}
 
-  section{
-    padding:75px 5%;
-  }
+  .features{gap:10px}
+  .feature{padding:18px}
 
-  .products{
-    gap:12px;
-  }
+  .hero-buttons{flex-direction:column}
+  .hero-buttons .btn{width:100%}
 
-  .product-info{
-    padding:13px;
-  }
-
-  .product-info h3{
-    font-size:13px;
-  }
-
-  .price{
-    font-size:14px;
-  }
-
-  .add{
-    padding:8px;
-    font-size:10px;
-  }
-
-  .features{
-    gap:10px;
-  }
-
-  .feature{
-    padding:18px;
-  }
-
-  .hero-buttons{
-    flex-direction:column;
-  }
-
-  .hero-buttons .btn{
-    width:100%;
-  }
-
-  .snap-actions{
-    grid-template-columns:1fr;
-  }
+  .snap-actions{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -1137,1438 +948,850 @@ footer{
 <body>
 
 <header>
-  <div class="nav">
+<div class="nav">
 
-    <a href="#accueil" class="logo-link">
-      <img
-        src="https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/IMG_3846.png"
-        alt="Logo USSAINT"
-      >
-      <span>USSAINT</span>
-    </a>
+<a href="#accueil" class="logo-link">
+<img src="https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/IMG_3846.png" alt="Logo USSAINT">
+<span>USSAINT</span>
+</a>
 
-    <nav id="navigation">
-      <a href="#accueil">Accueil</a>
-      <a href="#pays">Pays</a>
-      <a href="#collections">Collection</a>
-      <a href="#galerie">Galerie</a>
-      <a href="#contact">Contact</a>
+<nav id="navigation">
+<a href="#accueil">Accueil</a>
+<a href="#pays">Pays</a>
+<a href="#collections">Collection</a>
+<a href="#galerie">Galerie</a>
+<a href="#contact">Contact</a>
+<button class="btn btn-snap" onclick="openSnapOrder()">👻 Commander sur Snapchat</button>
+</nav>
 
-      <button
-        class="btn btn-snap"
-        onclick="openSnapOrder()"
-      >
-        👻 Commander sur Snapchat
-      </button>
-    </nav>
+<button class="cart-button" onclick="openCart()">🛒 <span id="cartCount">0</span></button>
+<div class="menu" onclick="toggleMenu()">☰</div>
 
-    <button
-      class="cart-button"
-      onclick="openCart()"
-    >
-      🛒 <span id="cartCount">0</span>
-    </button>
-
-    <div
-      class="menu"
-      onclick="toggleMenu()"
-    >
-      ☰
-    </div>
-
-  </div>
+</div>
 </header>
-
 
 <!-- HERO -->
 
 <section class="hero" id="accueil">
 
-  <div class="glow one"></div>
-  <div class="glow two"></div>
+<div class="glow one"></div>
+<div class="glow two"></div>
 
-  <div class="hero-content">
+<div class="hero-content">
 
-    <img
-      class="hero-watermark"
-      src="https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/IMG_3846.png"
-      alt=""
-    >
+<img class="hero-watermark" src="https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/IMG_3846.png" alt="">
 
-    <div class="badge">
-      ⚡ USSAINT PREMIUM STREETWEAR
-    </div>
+<div class="badge">⚡ USSAINT PREMIUM STREETWEAR</div>
 
-    <h1>USSAINT</h1>
+<h1>USSAINT</h1>
+<h2>PORTE TON ÉNERGIE.</h2>
 
-    <h2>PORTE TON ÉNERGIE.</h2>
+<div class="energy"></div>
 
-    <div class="energy"></div>
+<p>
+Des T-shirts créés pour ceux qui veulent
+porter leur style, leur énergie et leur identité.
+</p>
 
-    <p>
-      Des T-shirts créés pour ceux qui veulent
-      porter leur style, leur énergie et leur identité.
-    </p>
+<div class="hero-buttons">
 
-    <div class="hero-buttons">
+<a href="#collections" class="btn btn-primary">⚡ Voir la collection</a>
 
-      <a
-        href="#collections"
-        class="btn btn-primary"
-      >
-        ⚡ Voir la collection
-      </a>
+<button class="btn btn-whatsapp" onclick="quickWhatsApp()">📲 Commander</button>
 
-      <button
-        class="btn btn-whatsapp"
-        onclick="quickWhatsApp()"
-      >
-        📲 Commander
-      </button>
+<button class="btn btn-snap" onclick="openSnapOrder()">👻 Commander sur Snapchat</button>
 
-      <button
-        class="btn btn-snap"
-        onclick="openSnapOrder()"
-      >
-        👻 Commander sur Snapchat
-      </button>
-
-    </div>
-
-  </div>
+</div>
+</div>
 </section>
-
 
 <!-- MARQUEE -->
 
 <div class="marquee">
+<div class="marquee-track">
 
-  <div class="marquee-track">
+<span>⚡ USSAINT</span>
+<span><b>PREMIUM STREETWEAR</b></span>
+<span>🔥 PORTE TON ÉNERGIE</span>
+<span>🇸🇳 SÉNÉGAL</span>
+<span>🇲🇷 MAURITANIE</span>
+<span>📲 WHATSAPP</span>
+<span>👻 SNAPCHAT</span>
 
-    <span>⚡ USSAINT</span>
-    <span><b>PREMIUM STREETWEAR</b></span>
-    <span>🔥 PORTE TON ÉNERGIE</span>
-    <span>🇸🇳 7 000 FCFA</span>
-    <span>🇲🇷 500 MRU</span>
-    <span>📲 WHATSAPP</span>
-    <span>👻 SNAPCHAT</span>
-
-    <span>⚡ USSAINT</span>
-    <span><b>PREMIUM STREETWEAR</b></span>
-    <span>🔥 PORTE TON ÉNERGIE</span>
-    <span>🇸🇳 7 000 FCFA</span>
-    <span>🇲🇷 500 MRU</span>
-    <span>📲 WHATSAPP</span>
-    <span>👻 SNAPCHAT</span>
-
-  </div>
+<span>⚡ USSAINT</span>
+<span><b>PREMIUM STREETWEAR</b></span>
+<span>🔥 PORTE TON ÉNERGIE</span>
+<span>🇸🇳 SÉNÉGAL</span>
+<span>🇲🇷 MAURITANIE</span>
+<span>📲 WHATSAPP</span>
+<span>👻 SNAPCHAT</span>
 
 </div>
-
+</div>
 
 <!-- PAYS -->
 
 <section id="pays">
+<div class="container">
 
-  <div class="container">
+<div class="eyebrow">USSAINT WORLD</div>
+<h2 class="section-title">Choisis ton espace.</h2>
 
-    <div class="eyebrow">
-      USSAINT WORLD
-    </div>
+<p class="section-description">
+Sélectionne ton pays pour envoyer ta commande au bon numéro WhatsApp.
+</p>
 
-    <h2 class="section-title">
-      Choisis ton espace.
-    </h2>
+<div class="country-grid">
 
-    <p class="section-description">
-      Sélectionne ton pays pour afficher les prix,
-      la monnaie et les commandes correspondantes.
-    </p>
+<div class="country active" id="senegal">
 
-    <div class="country-grid">
+<div class="flag">🇸🇳</div>
+<span class="country-status">PAYS SÉLECTIONNÉ</span>
+<h3>Sénégal</h3>
 
-      <div
-        class="country active"
-        id="senegal"
-      >
+<p>
+Collection USSAINT disponible au Sénégal.
+Commandes directement sur WhatsApp.
+</p>
 
-        <div class="flag">🇸🇳</div>
+<button class="btn btn-primary" onclick="changeCountry('senegal')">Choisir Sénégal</button>
 
-        <span class="country-status">
-          PAYS SÉLECTIONNÉ
-        </span>
+</div>
 
-        <h3>Sénégal</h3>
+<div class="country mr" id="mauritanie">
 
-        <p>
-          Collection USSAINT disponible à Dakar.
-          Les T-shirts sont affichés en FCFA.
-        </p>
+<div class="flag">🇲🇷</div>
+<span class="country-status">CLIQUER POUR SÉLECTIONNER</span>
+<h3>Mauritanie</h3>
 
-        <div class="country-price">
-          7 000 FCFA
-        </div>
+<p>
+Collection USSAINT disponible en Mauritanie.
+Commandes directement sur WhatsApp.
+</p>
 
-        <button
-          class="btn btn-primary"
-          onclick="changeCountry('senegal')"
-        >
-          Choisir Sénégal
-        </button>
+<button class="btn btn-dark" onclick="changeCountry('mauritanie')">Choisir Mauritanie</button>
 
-      </div>
+</div>
 
-
-      <div
-        class="country mr"
-        id="mauritanie"
-      >
-
-        <div class="flag">🇲🇷</div>
-
-        <span class="country-status">
-          CLIQUER POUR SÉLECTIONNER
-        </span>
-
-        <h3>Mauritanie</h3>
-
-        <p>
-          Collection USSAINT disponible en Mauritanie.
-          Les T-shirts sont affichés en MRU.
-        </p>
-
-        <div class="country-price">
-          500 MRU
-        </div>
-
-        <button
-          class="btn btn-dark"
-          onclick="changeCountry('mauritanie')"
-        >
-          Choisir Mauritanie
-        </button>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 
 <!-- COLLECTION -->
 
 <section id="collections">
+<div class="container">
 
-  <div class="container">
+<div class="eyebrow">NEW DROP</div>
+<h2 class="section-title">La collection.</h2>
 
-    <div class="eyebrow">
-      NEW DROP
-    </div>
+<p class="section-description" id="priceInfo">
+Découvre les 10 nouveaux modèles USSAINT.
+Prix disponibles sur demande.
+</p>
 
-    <h2 class="section-title">
-      La collection.
-    </h2>
+<div class="products" id="products"></div>
 
-    <p
-      class="section-description"
-      id="priceInfo"
-    >
-      🇸🇳 Sénégal sélectionné :
-      chaque T-shirt coûte 7 000 FCFA.
-    </p>
-
-    <div
-      class="products"
-      id="products"
-    ></div>
-
-  </div>
-
+</div>
 </section>
-
 
 <!-- GALERIE -->
 
 <section id="galerie">
+<div class="container">
 
-  <div class="container">
+<div class="eyebrow">USSAINT VISUALS</div>
+<h2 class="section-title">L'énergie en images.</h2>
 
-    <div class="eyebrow">
-      USSAINT VISUALS
-    </div>
+<p class="section-description">
+Découvre les 10 nouveaux modèles USSAINT.
+</p>
 
-    <h2 class="section-title">
-      L'énergie en images.
-    </h2>
+<div class="gallery" id="gallery"></div>
 
-    <p class="section-description">
-      Découvre les différents modèles USSAINT.
-    </p>
-
-    <div
-      class="gallery"
-      id="gallery"
-    ></div>
-
-  </div>
-
+</div>
 </section>
-
 
 <!-- FEATURES -->
 
 <section>
+<div class="container">
 
-  <div class="container">
+<div class="eyebrow">WHY USSAINT</div>
+<h2 class="section-title">Plus qu'un T-shirt.</h2>
 
-    <div class="eyebrow">
-      WHY USSAINT
-    </div>
+<p class="section-description">USSAINT, c'est une identité.</p>
 
-    <h2 class="section-title">
-      Plus qu'un T-shirt.
-    </h2>
+<div class="features">
 
-    <p class="section-description">
-      USSAINT, c'est une identité.
-    </p>
+<div class="feature">
+<div class="feature-icon">⚡</div>
+<h3>ÉNERGIE</h3>
+<p>Une identité forte qui se remarque.</p>
+</div>
 
-    <div class="features">
+<div class="feature">
+<div class="feature-icon">👕</div>
+<h3>STYLE</h3>
+<p>Des modèles pensés pour ton quotidien.</p>
+</div>
 
-      <div class="feature">
-        <div class="feature-icon">⚡</div>
-        <h3>ÉNERGIE</h3>
-        <p>
-          Une identité forte qui se remarque.
-        </p>
-      </div>
+<div class="feature">
+<div class="feature-icon">✨</div>
+<h3>PREMIUM</h3>
+<p>Une expérience moderne et élégante.</p>
+</div>
 
-      <div class="feature">
-        <div class="feature-icon">👕</div>
-        <h3>STYLE</h3>
-        <p>
-          Des modèles pensés pour ton quotidien.
-        </p>
-      </div>
+<div class="feature">
+<div class="feature-icon">🚚</div>
+<h3>LIVRAISON</h3>
+<p>Livraison ou retrait selon ta zone.</p>
+</div>
 
-      <div class="feature">
-        <div class="feature-icon">✨</div>
-        <h3>PREMIUM</h3>
-        <p>
-          Une expérience moderne et élégante.
-        </p>
-      </div>
-
-      <div class="feature">
-        <div class="feature-icon">🚚</div>
-        <h3>LIVRAISON</h3>
-        <p>
-          Livraison ou retrait selon ta zone.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-
 
 <!-- CONTACT -->
 
 <section id="contact">
+<div class="container">
 
-  <div class="container">
+<div class="cta">
 
-    <div class="cta">
+<div class="eyebrow">USSAINT ENERGY</div>
 
-      <div class="eyebrow">
-        USSAINT ENERGY
-      </div>
+<h2>TON STYLE.<br>TON ÉNERGIE.</h2>
 
-      <h2>
-        TON STYLE.<br>
-        TON ÉNERGIE.
-      </h2>
+<p>
+Choisis ton pays, ajoute tes T-shirts au panier
+et commande directement.
+Les prix seront communiqués sur demande.
+</p>
 
-      <p>
-        Choisis ton pays, ajoute tes T-shirts
-        au panier et commande directement.
-      </p>
+<div class="social-buttons">
 
-      <div class="social-buttons">
+<button class="btn btn-whatsapp" onclick="checkoutWhatsApp()">📲 Commander sur WhatsApp</button>
 
-        <button
-          class="btn btn-whatsapp"
-          onclick="checkoutWhatsApp()"
-        >
-          📲 Commander sur WhatsApp
-        </button>
+<button class="btn btn-snap" onclick="openSnapOrder()">👻 Commander sur Snapchat</button>
 
-        <button
-          class="btn btn-snap"
-          onclick="openSnapOrder()"
-        >
-          👻 Commander sur Snapchat
-        </button>
+<button class="btn btn-dark" onclick="openCart()">🛒 Voir mon panier</button>
 
-        <button
-          class="btn btn-dark"
-          onclick="openCart()"
-        >
-          🛒 Voir mon panier
-        </button>
-
-      </div>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
+</div>
 </section>
-
 
 <!-- FOOTER -->
 
 <footer>
 
-  <div class="footer-logo">
-    USSAINT
-  </div>
+<div class="footer-logo">USSAINT</div>
 
-  <p>
-    Premium Streetwear • Dakar 🇸🇳 • Mauritanie 🇲🇷
-  </p>
+<p>Premium Streetwear • Dakar 🇸🇳 • Mauritanie 🇲🇷</p>
 
-  <div class="footer-socials">
+<div class="footer-socials">
 
-    <a
-      href="https://wa.me/22248529407"
-      target="_blank"
-      rel="noopener"
-    >
-      📱 WhatsApp
-    </a>
+<a href="https://wa.me/221783324806" target="_blank" rel="noopener">🇸🇳 WhatsApp Sénégal</a>
 
-    <a
-      href="https://snapchat.com/t/D4Rgn5PZ"
-      target="_blank"
-      rel="noopener"
-    >
-      👻 Snapchat
-    </a>
+<a href="https://wa.me/22248529407" target="_blank" rel="noopener">🇲🇷 WhatsApp Mauritanie</a>
 
-  </div>
-
-  <p>
-    © 2026 USSAINT — Tous droits réservés.
-  </p>
-
-</footer>
-
-
-<!-- BOUTONS FLOTTANTS -->
-
-<a
-  class="whatsapp"
-  href="https://wa.me/22248529407"
-  target="_blank"
-  rel="noopener"
-  aria-label="WhatsApp"
->
-  ☎
-</a>
-
-<a
-  class="snapchat"
-  href="#"
-  onclick="openSnapOrder();return false;"
-  aria-label="Snapchat"
->
-  👻
-</a>
-
-
-<!-- PANIER -->
-
-<div
-  class="overlay"
-  id="overlay"
-  onclick="closeCart()"
-></div>
-
-<aside
-  class="cart"
-  id="cart"
->
-
-  <div class="cart-header">
-
-    <h2>Panier 🛒</h2>
-
-    <button
-      class="close-cart"
-      onclick="closeCart()"
-    >
-      ×
-    </button>
-
-  </div>
-
-  <div
-    class="cart-items"
-    id="cartItems"
-  >
-    <p class="empty">
-      Ton panier est vide.
-    </p>
-  </div>
-
-  <div class="cart-bottom">
-
-    <div class="total">
-
-      <span>Total</span>
-
-      <span id="cartTotal">
-        0 FCFA
-      </span>
-
-    </div>
-
-    <div class="cart-orders">
-
-      <button
-        class="btn btn-whatsapp"
-        onclick="checkoutWhatsApp()"
-      >
-        📲 Commander sur WhatsApp
-      </button>
-
-      <button
-        class="btn btn-snap"
-        onclick="openSnapOrder()"
-      >
-        👻 Commander sur Snapchat
-      </button>
-
-    </div>
-
-  </div>
-
-</aside>
-
-
-<!-- MODALE SNAPCHAT -->
-
-<div
-  class="snap-modal"
-  id="snapModal"
->
-
-  <div class="snap-box">
-
-    <button
-      class="snap-close"
-      onclick="closeSnapOrder()"
-    >
-      ×
-    </button>
-
-    <div class="snap-icon">
-      👻
-    </div>
-
-    <h2>
-      Commande Snapchat
-    </h2>
-
-    <p class="snap-help">
-      Ton message est prêt.
-      Copie-le, puis ouvre Snapchat
-      pour l'envoyer à USSAINT.
-    </p>
-
-    <textarea
-      id="snapMessage"
-      readonly
-    ></textarea>
-
-    <div class="snap-actions">
-
-      <button
-        class="btn btn-primary"
-        onclick="copySnapMessage()"
-      >
-        📋 Copier le message
-      </button>
-
-      <a
-        href="https://snapchat.com/t/D4Rgn5PZ"
-        target="_blank"
-        rel="noopener"
-        class="btn btn-snap"
-      >
-        👻 Ouvrir Snapchat
-      </a>
-
-    </div>
-
-    <div
-      class="copy-success"
-      id="copySuccess"
-    >
-      ✅ Message copié !
-    </div>
-
-  </div>
+<a href="https://snapchat.com/t/D4Rgn5PZ" target="_blank" rel="noopener">👻 Snapchat</a>
 
 </div>
 
+<p>© 2026 USSAINT — Tous droits réservés.</p>
+
+</footer>
+
+<!-- BOUTONS FLOTTANTS -->
+
+<a class="whatsapp" id="floatingWhatsApp" href="https://wa.me/221783324806" target="_blank" rel="noopener" aria-label="WhatsApp">☎</a>
+
+<a class="snapchat" href="#" onclick="openSnapOrder();return false;" aria-label="Snapchat">👻</a>
+
+<!-- PANIER -->
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<aside class="cart" id="cart">
+
+<div class="cart-header">
+<h2>Panier 🛒</h2>
+<button class="close-cart" onclick="closeCart()">×</button>
+</div>
+
+<div class="cart-items" id="cartItems">
+<p class="empty">Ton panier est vide.</p>
+</div>
+
+<div class="cart-bottom">
+
+<div class="total">
+<span>Prix</span>
+<span>À confirmer</span>
+</div>
+
+<div class="cart-orders">
+
+<button class="btn btn-whatsapp" onclick="checkoutWhatsApp()">📲 Commander sur WhatsApp</button>
+
+<button class="btn btn-snap" onclick="openSnapOrder()">👻 Commander sur Snapchat</button>
+
+</div>
+</div>
+</aside>
+
+<!-- MODALE SNAPCHAT -->
+
+<div class="snap-modal" id="snapModal">
+
+<div class="snap-box">
+
+<button class="snap-close" onclick="closeSnapOrder()">×</button>
+
+<div class="snap-icon">👻</div>
+
+<h2>Commande Snapchat</h2>
+
+<p class="snap-help">
+Ton message est prêt. Copie-le, puis ouvre Snapchat pour l'envoyer à USSAINT.
+</p>
+
+<textarea id="snapMessage" readonly></textarea>
+
+<div class="snap-actions">
+
+<button class="btn btn-primary" onclick="copySnapMessage()">📋 Copier le message</button>
+
+<a href="https://snapchat.com/t/D4Rgn5PZ" target="_blank" rel="noopener" class="btn btn-snap">👻 Ouvrir Snapchat</a>
+
+</div>
+
+<div class="copy-success" id="copySuccess">✅ Message copié !</div>
+
+</div>
+</div>
 
 <script>
 
-/* ================= CONFIGURATION ================= */
+/* CONFIGURATION */
 
 const COUNTRY = {
 
-  senegal:{
-    name:"Sénégal",
-    flag:"🇸🇳",
-    currency:"FCFA",
-    price:7000
-  },
+senegal:{
+name:"Sénégal",
+flag:"🇸🇳",
+currency:"FCFA",
+phone:"221783324806"
+},
 
-  mauritanie:{
-    name:"Mauritanie",
-    flag:"🇲🇷",
-    currency:"MRU",
-    price:500
-  }
+mauritanie:{
+name:"Mauritanie",
+flag:"🇲🇷",
+currency:"MRU",
+phone:"22248529407"
+}
 
 };
 
 let currentCountry =
-  localStorage.getItem("ussaintCountry")
-  || "senegal";
+localStorage.getItem("ussaintCountry") || "senegal";
 
-let cart = [];
+if(!COUNTRY[currentCountry]){
+currentCountry="senegal";
+}
+
+let cart=[];
 
 
-/* ================= PRODUITS ================= */
+/* LES 10 NOUVEAUX T-SHIRTS */
 
-const products = [
+const products=[
 
-  {
-    name:"USSAINT ENERGY 01",
-    image:"IMG_1566.jpeg"
-  },
+{
+name:"USSAINT ENERGY 01",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/258182F0-AE25-4AB0-BA87-E8B697EAF4A6.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 02",
-    image:"IMG_1575.png"
-  },
+{
+name:"USSAINT ENERGY 02",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/5FF35EBB-0BF6-49F1-8FEC-0658DF0F1D0E.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 03",
-    image:"IMG_1592.png"
-  },
+{
+name:"USSAINT ENERGY 03",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/A2F97453-D284-41C9-9EF5-BE274635AF89.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 04",
-    image:"IMG_1593.png"
-  },
+{
+name:"USSAINT ENERGY 04",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/B30820B4-0310-42FF-A724-E20F65D30B5C.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 05",
-    image:"IMG_1628.jpeg"
-  },
+{
+name:"USSAINT ENERGY 05",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/B73318C9-CD33-4B71-842F-976F84EE90AB.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 06",
-    image:"IMG_2192.jpeg"
-  },
+{
+name:"USSAINT ENERGY 06",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/DE7FAF15-D512-4834-96A6-EF96D85FB407.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 07",
-    image:"IMG_2192.png"
-  },
+{
+name:"USSAINT ENERGY 07",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/E9B5C934-1BA0-446B-828E-7315C7137516.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 08",
-    image:"IMG_2265.jpeg"
-  },
+{
+name:"USSAINT ENERGY 08",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/EEEB552E-4630-45E8-B8B4-5889A74F6D25.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 09",
-    image:"IMG_2267.jpeg"
-  },
+{
+name:"USSAINT ENERGY 09",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/IMG_6790.jpeg"
+},
 
-  {
-    name:"USSAINT ENERGY 10",
-    image:"IMG_2274.jpeg"
-  },
-
-  {
-    name:"USSAINT ENERGY 11",
-    image:"IMG_2275.png"
-  },
-
-  {
-    name:"USSAINT ENERGY 12",
-    image:"IMG_2277.png"
-  },
-
-  {
-    name:"USSAINT ENERGY 13",
-    image:"IMG_2304.jpeg"
-  },
-
-  {
-    name:"USSAINT ENERGY 14",
-    image:"IMG_3205.png"
-  }
+{
+name:"USSAINT ENERGY 10",
+image:"https://raw.githubusercontent.com/daoudakane4095-gif/ussaint-store/main/IMG_6791.jpeg"
+}
 
 ];
 
 
-/* ================= PAYS ================= */
+/* PAYS */
 
 function getConfig(){
-  return COUNTRY[currentCountry];
+return COUNTRY[currentCountry];
 }
 
 function changeCountry(country){
 
-  if(!COUNTRY[country]){
-    return;
-  }
+if(!COUNTRY[country])return;
 
-  if(
-    cart.length > 0 &&
-    currentCountry !== country
-  ){
+if(cart.length>0 && currentCountry!==country){
 
-    const confirmation = confirm(
-      "Changer de pays va vider ton panier afin de ne pas mélanger FCFA et MRU. Continuer ?"
-    );
+const confirmation=confirm(
+"Changer de pays va vider ton panier. Continuer ?"
+);
 
-    if(!confirmation){
-      return;
-    }
+if(!confirmation)return;
 
-    cart = [];
-  }
+cart=[];
+}
 
-  currentCountry = country;
+currentCountry=country;
 
-  localStorage.setItem(
-    "ussaintCountry",
-    country
-  );
+localStorage.setItem("ussaintCountry",country);
 
-  updateCountryUI();
-  renderProducts();
-  updateCart();
+updateCountryUI();
+renderProducts();
+updateCart();
+updateWhatsAppLink();
 
 }
 
 
-/* ================= AFFICHAGE PAYS ================= */
+/* AFFICHAGE PAYS */
 
 function updateCountryUI(){
 
-  const senegal =
-    document.getElementById("senegal");
+const senegal=document.getElementById("senegal");
+const mauritanie=document.getElementById("mauritanie");
 
-  const mauritanie =
-    document.getElementById("mauritanie");
+senegal.classList.remove("active");
+mauritanie.classList.remove("active");
 
-  senegal.classList.remove("active");
-  mauritanie.classList.remove("active");
+if(currentCountry==="senegal"){
 
-  if(currentCountry === "senegal"){
+senegal.classList.add("active");
 
-    senegal.classList.add("active");
+senegal.querySelector(".country-status").textContent="PAYS SÉLECTIONNÉ";
 
-    senegal.querySelector(
-      ".country-status"
-    ).textContent =
-      "PAYS SÉLECTIONNÉ";
+mauritanie.querySelector(".country-status").textContent="CLIQUER POUR SÉLECTIONNER";
 
-    mauritanie.querySelector(
-      ".country-status"
-    ).textContent =
-      "CLIQUER POUR SÉLECTIONNER";
+}else{
 
-  }else{
+mauritanie.classList.add("active");
 
-    mauritanie.classList.add("active");
+mauritanie.querySelector(".country-status").textContent="PAYS SÉLECTIONNÉ";
 
-    mauritanie.querySelector(
-      ".country-status"
-    ).textContent =
-      "PAYS SÉLECTIONNÉ";
+senegal.querySelector(".country-status").textContent="CLIQUER POUR SÉLECTIONNER";
 
-    senegal.querySelector(
-      ".country-status"
-    ).textContent =
-      "CLIQUER POUR SÉLECTIONNER";
+}
 
-  }
+const config=getConfig();
 
-  const config = getConfig();
-
-  document.getElementById(
-    "priceInfo"
-  ).textContent =
-    config.flag +
-    " " +
-    config.name +
-    " sélectionné : chaque T-shirt coûte " +
-    config.price.toLocaleString("fr-FR") +
-    " " +
-    config.currency +
-    ".";
+document.getElementById("priceInfo").textContent=
+config.flag+" "+config.name+
+" sélectionné : prix communiqués sur demande.";
 
 }
 
 
-/* ================= PRODUITS ================= */
+/* NUMÉRO WHATSAPP SELON LE PAYS */
+
+function updateWhatsAppLink(){
+
+const config=getConfig();
+
+document.getElementById("floatingWhatsApp").href=
+"https://wa.me/"+config.phone;
+
+}
+
+
+/* PRODUITS */
 
 function renderProducts(){
 
-  const container =
-    document.getElementById("products");
+const container=document.getElementById("products");
 
-  container.innerHTML = "";
+container.innerHTML="";
 
-  const config = getConfig();
+const config=getConfig();
 
-  products.forEach(
-    (product,index)=>{
+products.forEach((product,index)=>{
 
-      const article =
-        document.createElement("article");
+const article=document.createElement("article");
 
-      article.className =
-        "product";
+article.className="product";
 
-      article.innerHTML = `
+article.innerHTML=`
 
-        <div class="product-image">
+<div class="product-image">
 
-          <span class="tag">
-            USSAINT ENERGY
-          </span>
+<span class="tag">USSAINT ENERGY</span>
 
-          <img
-            src="${product.image}"
-            alt="${product.name}"
-            loading="lazy"
-            onerror="this.style.display='none';"
-          >
+<img
+src="${product.image}"
+alt="${product.name}"
+loading="lazy"
+onerror="this.style.display='none';this.parentElement.style.background='#111827';"
+>
 
-        </div>
+</div>
 
-        <div class="product-info">
+<div class="product-info">
 
-          <h3>
-            ${product.name}
-          </h3>
+<h3>${product.name}</h3>
 
-          <p>
-            T-shirt Premium •
-            ${config.name}
-          </p>
+<p>T-shirt Premium • ${config.name}</p>
 
-          <div class="product-bottom">
+<div class="product-bottom">
 
-            <div>
+<div>
+<strong>Prix sur demande</strong>
 
-              <div class="price">
+<span class="country-mini">
+${config.flag} ${config.name}
+</span>
+</div>
 
-                ${config.price.toLocaleString("fr-FR")}
-                ${config.currency}
+<button class="add" onclick="addToCart(${index})">
++ Panier
+</button>
 
-              </div>
+</div>
+</div>
+`;
 
-              <span class="country-mini">
+container.appendChild(article);
 
-                ${config.flag}
-                ${config.name}
-
-              </span>
-
-            </div>
-
-            <button
-              class="add"
-              onclick="addToCart(${index})"
-            >
-              + Panier
-            </button>
-
-          </div>
-
-        </div>
-
-      `;
-
-      container.appendChild(article);
-
-    }
-  );
+});
 
 }
 
 
-/* ================= PANIER ================= */
+/* PANIER */
 
 function addToCart(index){
 
-  const config =
-    getConfig();
+const product=products[index];
 
-  const product =
-    products[index];
+cart.push({
+name:product.name,
+country:currentCountry,
+countryName:getConfig().name
+});
 
-  cart.push({
-
-    name:product.name,
-
-    price:config.price,
-
-    currency:config.currency,
-
-    country:currentCountry,
-
-    countryName:config.name
-
-  });
-
-  updateCart();
-
-  openCart();
+updateCart();
+openCart();
 
 }
-
 
 function removeItem(index){
 
-  cart.splice(index,1);
-
-  updateCart();
+cart.splice(index,1);
+updateCart();
 
 }
-
 
 function updateCart(){
 
-  const count =
-    document.getElementById(
-      "cartCount"
-    );
+const count=document.getElementById("cartCount");
+const items=document.getElementById("cartItems");
 
-  const items =
-    document.getElementById(
-      "cartItems"
-    );
+count.textContent=cart.length;
 
-  const total =
-    document.getElementById(
-      "cartTotal"
-    );
+if(cart.length===0){
 
-  count.textContent =
-    cart.length;
+items.innerHTML='<p class="empty">Ton panier est vide.</p>';
 
-  if(cart.length === 0){
+return;
 
-    items.innerHTML =
-      '<p class="empty">Ton panier est vide.</p>';
+}
 
-    total.textContent =
-      currentCountry === "senegal"
-      ? "0 FCFA"
-      : "0 MRU";
+items.innerHTML="";
 
-    return;
+cart.forEach((item,index)=>{
 
-  }
+const div=document.createElement("div");
 
-  let totalAmount = 0;
+div.className="cart-item";
 
-  items.innerHTML = "";
+div.innerHTML=`
 
-  cart.forEach(
-    (item,index)=>{
+<div>
+<strong>${item.name}</strong>
+<small>Prix sur demande • ${item.countryName}</small>
+</div>
 
-      totalAmount +=
-        item.price;
+<button class="remove" onclick="removeItem(${index})">
+Supprimer
+</button>
 
-      const div =
-        document.createElement(
-          "div"
-        );
+`;
 
-      div.className =
-        "cart-item";
+items.appendChild(div);
 
-      div.innerHTML = `
-
-        <div>
-
-          <strong>
-            ${item.name}
-          </strong>
-
-          <small>
-
-            ${item.price.toLocaleString("fr-FR")}
-            ${item.currency}
-
-            •
-            ${item.countryName}
-
-          </small>
-
-        </div>
-
-        <button
-          class="remove"
-          onclick="removeItem(${index})"
-        >
-          Supprimer
-        </button>
-
-      `;
-
-      items.appendChild(div);
-
-    }
-  );
-
-  total.textContent =
-    totalAmount.toLocaleString(
-      "fr-FR"
-    )
-    + " "
-    + cart[0].currency;
+});
 
 }
 
 
-/* ================= CART ================= */
+/* OUVRIR / FERMER PANIER */
 
 function openCart(){
 
-  document
-    .getElementById("cart")
-    .classList.add("show");
+document.getElementById("cart").classList.add("show");
 
-  document
-    .getElementById("overlay")
-    .classList.add("show");
+document.getElementById("overlay").classList.add("show");
 
 }
-
 
 function closeCart(){
 
-  document
-    .getElementById("cart")
-    .classList.remove("show");
+document.getElementById("cart").classList.remove("show");
 
-  document
-    .getElementById("overlay")
-    .classList.remove("show");
+document.getElementById("overlay").classList.remove("show");
 
 }
 
 
-/* ================= WHATSAPP ================= */
+/* MESSAGE WHATSAPP */
 
-function quickWhatsApp(){
+function buildOrderMessage(){
 
-  const config =
-    getConfig();
+const config=getConfig();
 
-  const message =
-
-`🔥 COMMANDE USSAINT
+let message=`🔥 COMMANDE USSAINT
 
 Bonjour USSAINT 👋
 
-Je souhaite commander un T-shirt.
+Je souhaite commander.
 
 🌍 Pays : ${config.name}
 
-💰 Prix : ${config.price.toLocaleString("fr-FR")} ${config.currency}
+`;
 
-Pouvez-vous me montrer les modèles disponibles ?
+if(cart.length===0){
 
-Merci 🔥`;
+message+=`
+👕 Je souhaite découvrir les modèles disponibles.
 
-  window.open(
-    "https://wa.me/22248529407?text="
-    + encodeURIComponent(message),
-    "_blank"
-  );
+`;
+
+}else{
+
+message+=`👕 MES T-SHIRTS :
+
+`;
+
+cart.forEach((item,index)=>{
+
+message+=`${index+1}. ${item.name}
+`;
+
+});
+
+}
+
+message+=`
+💰 Prix : à confirmer.
+
+🚚 Livraison / retrait à confirmer.
+
+Merci USSAINT 🔥`;
+
+return message;
+
+}
+
+
+function quickWhatsApp(){
+
+const config=getConfig();
+
+const message=buildOrderMessage();
+
+window.open(
+"https://wa.me/"+config.phone+"?text="+encodeURIComponent(message),
+"_blank"
+);
 
 }
 
 
 function checkoutWhatsApp(){
 
-  if(cart.length === 0){
-
-    quickWhatsApp();
-
-    return;
-
-  }
-
-  let total = 0;
-
-  let message =
-
-`🔥 COMMANDE USSAINT
-
-Bonjour USSAINT 👋
-
-Je souhaite commander :
-
-`;
-
-  cart.forEach(
-    (item,index)=>{
-
-      total += item.price;
-
-      message +=
-
-`${index + 1}. ${item.name}
-
-💰 ${item.price.toLocaleString("fr-FR")} ${item.currency}
-
-`;
-
-    }
-  );
-
-  message +=
-
-`━━━━━━━━━━━━━━
-
-🌍 Pays : ${cart[0].countryName}
-
-💰 TOTAL : ${total.toLocaleString("fr-FR")} ${cart[0].currency}
-
-🚚 Livraison / retrait à confirmer.
-
-Merci USSAINT 🔥`;
-
-  window.open(
-    "https://wa.me/22248529407?text="
-    + encodeURIComponent(message),
-    "_blank"
-  );
+quickWhatsApp();
 
 }
 
 
-/* ================= SNAPCHAT ================= */
+/* SNAPCHAT */
 
 function openSnapOrder(){
 
-  const config =
-    getConfig();
+document.getElementById("snapMessage").value=
+buildOrderMessage();
 
-  let message = "";
+document.getElementById("copySuccess").classList.remove("show");
 
-  if(cart.length === 0){
-
-    message =
-
-`🔥 COMMANDE USSAINT
-
-Bonjour USSAINT 👋
-
-Je souhaite commander un T-shirt.
-
-🌍 Pays : ${config.name}
-
-💰 Prix : ${config.price.toLocaleString("fr-FR")} ${config.currency}
-
-Pouvez-vous me montrer les modèles disponibles ?
-
-Merci 🔥`;
-
-  }else{
-
-    let total = 0;
-
-    message =
-
-`🔥 COMMANDE USSAINT
-
-Bonjour USSAINT 👋
-
-Je souhaite commander :
-
-`;
-
-    cart.forEach(
-      (item,index)=>{
-
-        total += item.price;
-
-        message +=
-
-`${index + 1}. ${item.name}
-
-💰 ${item.price.toLocaleString("fr-FR")} ${item.currency}
-
-`;
-
-      }
-    );
-
-    message +=
-
-`━━━━━━━━━━━━━━
-
-🌍 Pays : ${cart[0].countryName}
-
-💰 TOTAL : ${total.toLocaleString("fr-FR")} ${cart[0].currency}
-
-🚚 Livraison / retrait à confirmer.
-
-Merci USSAINT 🔥`;
-
-  }
-
-  document.getElementById(
-    "snapMessage"
-  ).value =
-    message;
-
-  document.getElementById(
-    "copySuccess"
-  ).classList.remove(
-    "show"
-  );
-
-  document.getElementById(
-    "snapModal"
-  ).classList.add(
-    "show"
-  );
+document.getElementById("snapModal").classList.add("show");
 
 }
-
 
 function closeSnapOrder(){
 
-  document.getElementById(
-    "snapModal"
-  ).classList.remove(
-    "show"
-  );
+document.getElementById("snapModal").classList.remove("show");
 
 }
-
 
 async function copySnapMessage(){
 
-  const message =
-    document.getElementById(
-      "snapMessage"
-    ).value;
+const message=document.getElementById("snapMessage").value;
 
-  try{
+try{
 
-    await navigator.clipboard.writeText(
-      message
-    );
+await navigator.clipboard.writeText(message);
 
-  }catch(error){
+}catch(error){
 
-    const textarea =
-      document.getElementById(
-        "snapMessage"
-      );
+const textarea=document.getElementById("snapMessage");
 
-    textarea.focus();
+textarea.focus();
+textarea.select();
 
-    textarea.select();
+document.execCommand("copy");
 
-    document.execCommand(
-      "copy"
-    );
+}
 
-  }
+const success=document.getElementById("copySuccess");
 
-  const success =
-    document.getElementById(
-      "copySuccess"
-    );
+success.classList.add("show");
 
-  success.classList.add(
-    "show"
-  );
+setTimeout(()=>{
 
-  setTimeout(
-    ()=>{
-      success.classList.remove(
-        "show"
-      );
-    },
-    3000
-  );
+success.classList.remove("show");
+
+},3000);
 
 }
 
 
-/* ================= MENU ================= */
+/* MENU */
 
 function toggleMenu(){
 
-  document
-    .getElementById(
-      "navigation"
-    )
-    .classList.toggle(
-      "show"
-    );
+document.getElementById("navigation").classList.toggle("show");
 
 }
 
+document.querySelectorAll("nav a").forEach(link=>{
 
-document
-  .querySelectorAll("nav a")
-  .forEach(
-    link=>{
+link.addEventListener("click",()=>{
 
-      link.addEventListener(
-        "click",
-        ()=>{
-          document
-            .getElementById(
-              "navigation"
-            )
-            .classList.remove(
-              "show"
-            );
-        }
-      );
+document.getElementById("navigation").classList.remove("show");
 
-    }
-  );
+});
+
+});
 
 
-/* ================= GALERIE ================= */
+/* GALERIE : UNIQUEMENT LES 10 NOUVEAUX MODÈLES */
 
-const galleryImages = [
+const gallery=document.getElementById("gallery");
 
-  "IMG_1566.jpeg",
-  "IMG_1575.png",
-  "IMG_1592.png",
-  "IMG_1593.png",
-  "IMG_1628.jpeg",
-  "IMG_2192.jpeg",
-  "IMG_2192.png",
-  "IMG_2265.jpeg",
-  "IMG_2267.jpeg",
-  "IMG_2274.jpeg",
-  "IMG_2275.png",
-  "IMG_2277.png",
-  "IMG_2304.jpeg",
-  "IMG_3205.png"
+products.forEach((product,index)=>{
 
-];
+const item=document.createElement("div");
 
-const gallery =
-  document.getElementById(
-    "gallery"
-  );
+item.className="gallery-item";
 
-galleryImages.forEach(
-  (image,index)=>{
+item.innerHTML=`
 
-    const item =
-      document.createElement(
-        "div"
-      );
+<img
+src="${product.image}"
+alt="USSAINT ${index+1}"
+loading="lazy"
+>
 
-    item.className =
-      "gallery-item";
+`;
 
-    item.innerHTML = `
+gallery.appendChild(item);
 
-      <img
-        src="${image}"
-        alt="USSAINT ${index + 1}"
-        loading="lazy"
-      >
-
-    `;
-
-    gallery.appendChild(
-      item
-    );
-
-  }
-);
+});
 
 
-/* ================= MODALE ================= */
+/* MODALE */
 
-document
-  .getElementById("snapModal")
-  .addEventListener(
-    "click",
-    function(event){
+document.getElementById("snapModal").addEventListener("click",function(event){
 
-      if(
-        event.target === this
-      ){
-        closeSnapOrder();
-      }
+if(event.target===this){
+closeSnapOrder();
+}
 
-    }
-  );
+});
 
 
-/* ================= ESC ================= */
+/* ESC */
 
-document.addEventListener(
-  "keydown",
-  event=>{
+document.addEventListener("keydown",event=>{
 
-    if(
-      event.key === "Escape"
-    ){
+if(event.key==="Escape"){
 
-      closeCart();
-      closeSnapOrder();
+closeCart();
+closeSnapOrder();
 
-    }
+}
 
-  }
-);
+});
 
 
-/* ================= START ================= */
+/* START */
 
 updateCountryUI();
 
 renderProducts();
 
 updateCart();
+
+updateWhatsAppLink();
 
 </script>
 
